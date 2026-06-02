@@ -28,7 +28,9 @@ An immersive **Virtual Reality experience** built for the Meta Quest headset in 
 
 <div align="center">
 
-https://github.com/PreetMhala/CSE566-VR-Assignment2/raw/refs/heads/main/Demo_Video_Assignment2_VR.mp4
+[![VR Bird Feeding Experience — CSE 566 Demo | Meta Quest | Unity](https://img.youtube.com/vi/nL0MW38zyr0/maxresdefault.jpg)](https://youtu.be/nL0MW38zyr0)
+
+*Click the thumbnail above to watch the full demo on YouTube*
 
 </div>
 

@@ -66,6 +66,7 @@ ExportedObj/
 # ===========================
 # Large Binary Files
 # ===========================
-# Videos are tracked via Git LFS (see .gitattributes)
+# Demo video hosted on YouTube — not stored in repo
+*.mp4
 *.mov
 *.avi
