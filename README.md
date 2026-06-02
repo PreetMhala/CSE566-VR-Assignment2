@@ -24,7 +24,13 @@ An immersive **Virtual Reality experience** built for the Meta Quest headset in 
 
 ## Demo Video
 
-> 📽️ *Demo video coming soon — will be linked here once uploaded to YouTube.*
+> Full walkthrough of the VR Bird Feeding Experience — fruit collection, feeding zones, day/night cycle, balloon ride, and extra credit features running live on Meta Quest.
+
+<div align="center">
+
+https://github.com/PreetMhala/CSE566-VR-Assignment2/raw/refs/heads/main/Demo_Video_Assignment2_VR.mp4
+
+</div>
 
 ---
 

@@ -66,7 +66,6 @@ ExportedObj/
 # ===========================
 # Large Binary Files
 # ===========================
-# Demo video is hosted on YouTube — too large for GitHub (534 MB)
-*.mp4
+# Videos are tracked via Git LFS (see .gitattributes)
 *.mov
 *.avi
