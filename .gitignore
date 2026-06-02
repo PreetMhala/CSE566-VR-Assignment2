@@ -1,0 +1,72 @@
+# ===========================
+# Unity Generated Folders
+# ===========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+[Pp]reviews/
+
+# ===========================
+# Unity Auto-Generated Files
+# ===========================
+sysinfo.txt
+*.tmp
+*.lock
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.user
+
+# ===========================
+# Burst Debug (Do Not Ship)
+# ===========================
+*_BurstDebugInformation_DoNotShip/
+
+# ===========================
+# Crash / Debug Files
+# ===========================
+mono_crash.*
+crashlytics-build.properties
+
+# ===========================
+# macOS System Files
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ===========================
+# Windows System Files
+# ===========================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===========================
+# Visual Studio / Rider / VS Code
+# ===========================
+.vs/
+.idea/
+*.pidb
+*.pdb
+*.mdb
+ExportedObj/
+*.booproj
+
+# ===========================
+# Large Binary Files
+# ===========================
+# Demo video is hosted on YouTube — too large for GitHub (534 MB)
+*.mp4
+*.mov
+*.avi
